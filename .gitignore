@@ -1,0 +1,7 @@
+@'
+.venv/
+__pycache__/
+*.pyc
+outputs/
+ontology/medguard.owl
+'@ | Set-Content -Path .gitignore -Encoding UTF8
